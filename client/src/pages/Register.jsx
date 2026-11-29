@@ -60,7 +60,7 @@ function Register() {
             navigate("/dashboard");
         }
         catch (err) {
-            setErrors({ general: err.response?.data?.error || "Connection Failure ..." })
+            setErrors({ general: err.response?.data?.message || err.response?.data?.error || "Connection Failure ..." })
         }
         finally {
             setLoading(false);
@@ -189,6 +189,7 @@ function Register() {
                                 animate={{ opacity: 1, scale: 1 }}
                                 className="mx-6 mt-6 p-4 bg-red-950/20 rounded-2xl border border-red-900/20 text-[10px] font-black uppercase tracking-widest flex items-center gap-4 ">
                                 <ShieldCheck size={18} className="animate-pulse" />
+                                <span>{errors.general}</span>
                             </motion.div>
                         )}
 
@@ -225,7 +226,7 @@ function Register() {
                                 disabled={loading}
                                 className="w-full group relative bg-blue-600 hover:bg-blue-500 text-white py-4 sm:py-6 rounded-2xl font-black uppercase tracking-[0.2em] sm:tracking-[0.3em] text-xs transition-all flex items-center justify-center gap-3 shadow-2xl shadow-blue-950/20 mt-6 sm:mt-8 active:scale-95 disabled:opacity-50">
                                 {loading ? (<Loader2/>) : <>
-                                Register Now<ChevronRight/></>}
+                                Register Now</>}
                             </button>
                         </form>
                     </div>
