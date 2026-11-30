@@ -57,7 +57,7 @@ export default function Navbar() {
 
                         <div className="flex flex-col">
                             <span className="text-base sm:text-lg font-black text-white tracking-tight leading-none italic uppercase">
-                                Wander{" "}
+                                Pathik{" "}
                                 <span className="text-blue-500">AI</span>
                             </span>
 

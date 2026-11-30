@@ -59,7 +59,7 @@ function Login() {
             <Globe size={24} className="text-blue-500" />
           </div>
           <span className="text-2xl font-black italic uppercase tracking-tighter text-white">
-            Wander <span className="text-blue-600 not-italic">AI.</span>
+            Pathik <span className="text-blue-600 not-italic">AI.</span>
           </span>
         </Link>
 
@@ -122,7 +122,7 @@ function Login() {
                 <Globe size={20} className="text-blue-500" />
               </div>
               <span className="text-xl font-black italic uppercase tracking-tighter text-white">
-                Wander <span className="text-blue-600 not-italic">AI.</span>
+                Pathik <span className="text-blue-600 not-italic">AI.</span>
               </span>
             </Link>
           </div>
@@ -210,7 +210,7 @@ function Login() {
           </div>
 
           <p className="mt-8 sm:mt-12 text-center text-[8px] sm:text-[9px] font-black text-gray-800 uppercase tracking-[0.25em] sm:tracking-[0.5em] hover:text-white/90 transition-all duration-700">
-            Encrypted End-to-End // wanderAI Architecture
+            Encrypted End-to-End // pathikAI Architecture
           </p>
         </div>
       </div>

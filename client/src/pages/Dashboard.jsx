@@ -25,8 +25,17 @@ import {
 import { Link } from "react-router-dom";
 import StatsBox from "../components/StatBox";
 import ActivityItem from "../components/ActivityItem";
+import { useAuth } from '../context/AuthContext';
 
 function Dashboard() {
+  const {user} = useAuth();
+
+  const loginTimestamp = new Date().toLocaleDateString([], {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+
+
   return (
     <div className="min-h-screen bg-[#09090b] text-[#fafafa] font-sans selection:bg-blue-500/30 overflow-x-hidden">
 
@@ -45,9 +54,12 @@ function Dashboard() {
               </div>
 
               <span className="text-[10px] font-black text-gray-500 uppercase tracking-widest break-all sm:break-normal">
-                Session Active: <span>admin@onlineittuts.com</span>
+                Session Active: <span className="text-white">{user?.email || "admin111@gmail.com"}</span>
               </span>
             </div>
+            <h1 className="text-5xl md:text-7xl font-black tracking-tighter leading-none uppercase italic">
+              Welcome, {" "} <span className="text-blue-600">{user?.name.split(" ")[0]}</span>
+            </h1>
           </motion.div>
 
           <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-3 sm:gap-4 w-full lg:w-auto">

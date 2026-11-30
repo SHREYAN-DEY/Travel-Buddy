@@ -83,7 +83,7 @@ function Register() {
                         <Globe size={24} className="text-blue-600" />
                     </div>
                     <span className="text-2xl font-black italic uppercase tracking-tighter text-white">
-                        Wander <span className="text-blue-600 not-italic">AI.</span>
+                        Pathik <span className="text-blue-600 not-italic">AI.</span>
                     </span>
                 </Link>
 
@@ -140,8 +140,8 @@ function Register() {
                 </div>
 
                 {/* Footer Link */}
-                <div className="relative z-10 text-[10px] font-black text-gray-700 uppercase tracking-[0.05em] hover:text-white/90 transition-all duration-700">
-                    &copy;2026 Wander AI // Global Deployment Active
+                <div className="relative z-10 text-[10px] font-black text-gray-700 uppercase tracking-widest hover:text-white/90 transition-all duration-700">
+                    &copy;2026 Pathik AI // Global Deployment Active
                 </div>
             </div>
 
@@ -156,7 +156,7 @@ function Register() {
                                 <Globe size={20} className="text-blue-600" />
                             </div>
                             <span className="text-xl font-black italic uppercase tracking-tighter text-white">
-                                Wander <span className="text-blue-600 not-italic">AI.</span>
+                                Pathik <span className="text-blue-600 not-italic">AI.</span>
                             </span>
                         </a>
                     </div>
