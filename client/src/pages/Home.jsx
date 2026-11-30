@@ -258,7 +258,7 @@ function Home() {
                             Global Linkage Protocol
                         </h2>
                         <p className="text-gray-500 text-base sm:text-lg mb-8 sm:mb-10 font-medium">
-                            WanderAI connects to a mesh network of 400+ orbital satellites to
+                            PathikAI connects to a mesh network of 400+ orbital satellites to
                             ensure your itinerary is updated even in zero-connectivity
                             deadzones.
                         </p>
@@ -324,7 +324,7 @@ function Home() {
                 <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 sm:gap-12">
 
                     <div className="text-2xl sm:text-3xl font-black text-white uppercase italic tracking-tighter">
-                        Wander <span className="text-blue-600">AI</span>
+                        Pathik <span className="text-blue-600">AI</span>
                     </div>
 
                     <div className="flex flex-wrap justify-center gap-8 sm:gap-12 text-[10px] font-black text-gray-600 uppercase tracking-[0.3em] sm:tracking-[0.4em]">
@@ -342,7 +342,7 @@ function Home() {
                     </div>
 
                     <p className="text-[10px] font-bold text-gray-600 uppercase tracking-widest text-center hover:text-white/90 transition-all duration-700">
-                        &copy; 2026 Wander AI // Distributed Architecture // Encrypted Mission Data
+                        &copy; 2026 Pathik AI // Distributed Architecture // Encrypted Mission Data
                     </p>
 
                 </div>
